@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Script to Audio Narrator",
+  "description": "Transform YouTube scripts into professional voice-overs using Gemini TTS. Manage script segments, customize voices, pitch, speed, and merge them into a single high-quality export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
